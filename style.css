@@ -449,7 +449,9 @@ footer {
 }
 
 #f06a005e_1767828173 {
-    margin-top: 3rem;
+    margin: 3rem auto 0 auto;
+    max-width: 900px;
+    width: 100%;
 }
 
 /* Splash Screen Styles */
