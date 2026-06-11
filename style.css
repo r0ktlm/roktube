@@ -275,6 +275,29 @@ header {
     font-weight: 500;
 }
 
+#btn-comments {
+    background: var(--text-main);
+    color: var(--primary-bg);
+    border: 1px solid var(--text-main);
+    border-radius: 4px;
+}
+
+#btn-comments .control-icon,
+#btn-comments .control-label {
+    color: var(--primary-bg);
+}
+
+#btn-comments:hover {
+    background: var(--text-secondary);
+    border-color: var(--text-secondary);
+    opacity: 0.95;
+}
+
+#btn-comments:hover .control-icon,
+#btn-comments:hover .control-label {
+    color: var(--primary-bg);
+}
+
 .speed-control {
     background: var(--card-bg);
     border: 1px solid var(--border);
