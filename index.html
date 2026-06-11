@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RokTube - YouTube er Maire Bap</title>
+
+    <!-- Website Preview Meta Tags -->
+    <meta name="description" content="RokTube - YouTube er Maire Bap">
+    <meta property="og:title" content="RokTube - YouTube er Maire Bap">
+    <meta property="og:description" content="Watch the coolest clips on RokTube.">
+    <meta property="og:image" content="https://huggingface.co/rktimsardar/vidz/resolve/main/thumbs/preview.png">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Preview -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="RokTube - YouTube er Maire Bap">
+    <meta name="twitter:image" content="https://huggingface.co/rktimsardar/vidz/resolve/main/thumbs/preview.png">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.powr.io/powr.js?platform=html" defer></script>
+</head>
+
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen" class="splash-screen">
+        <img src="https://huggingface.co/rktimsardar/vidz/resolve/main/thumbs/splash.jpg" alt="Splash Image"
+            class="splash-img">
+    </div>
+
+    <div class="container">
+        <header>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">🌙</button>
+            <img src="https://huggingface.co/rktimsardar/vidz/resolve/main/thumbs/logo.png?download=true"
+                alt="RokTube Logo" class="logo-img">
+        </header>
+
+        <!-- Main Video Player Section -->
+        <main>
+            <div class="player-container">
+                <!-- Placeholder for actual video; using an image for backbone -->
+                <video id="main-video" class="video-placeholder" width="100%" height="100%" autoplay controls>
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="video-info">
+                <h2 id="current-video-title">Loading...</h2>
+                <p id="current-video-stats" class="video-meta-large"></p>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls-area">
+                <button class="control-btn" id="btn-prev">
+                    <span class="control-icon">⏮</span>
+                    <span class="control-label">Previous Video</span>
+                </button>
+                <button class="control-btn" id="btn-back10">
+                    <span class="control-icon">↺</span>
+                    <span class="control-label">10s Backward</span>
+                </button>
+                <button class="control-btn" id="btn-fwd10">
+                    <span class="control-icon">↻</span>
+                    <span class="control-label">10s Forward</span>
+                </button>
+                <button class="control-btn" id="btn-next">
+                    <span class="control-icon">⏭</span>
+                    <span class="control-label">Next Video</span>
+                </button>
+                <button class="control-btn" id="btn-fullscreen">
+                    <span class="control-icon">⛶</span>
+                    <span class="control-label">Fullscreen</span>
+                </button>
+                <button class="control-btn" id="btn-comments">
+                    <span class="control-icon">💬</span>
+                    <span class="control-label">Comments</span>
+                </button>
+
+                <div class="speed-control">
+                    <label for="speed-select" class="speed-label">Speed</label>
+                    <select id="speed-select">
+                        <option value="0.5">0.5x</option>
+                        <option value="0.75">0.75x</option>
+                        <option value="1.0" selected>1.0x</option>
+                        <option value="1.25">1.25x</option>
+                        <option value="1.5">1.5x</option>
+                        <option value="2.0">2.0x</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Recommendations Grid -->
+            <div id="video-grid" class="grid-container">
+                <!-- Javascript will populate this -->
+            </div>
+
+            <!-- POWR Comments Widget -->
+            <div class="powr-comments" id="f06a005e_1767828173"></div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Copyright Roktim©. Amar permission na niye video share dile khobor ase</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+</html>
