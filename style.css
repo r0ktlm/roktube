@@ -298,6 +298,24 @@ header {
     color: var(--primary-bg);
 }
 
+/* Dark mode specific styles for the comment button */
+body.night-mode #btn-comments {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+}
+
+body.night-mode #btn-comments .control-icon,
+body.night-mode #btn-comments .control-label {
+    color: #ffffff;
+}
+
+body.night-mode #btn-comments:hover {
+    background: #e04343;
+    border-color: #e04343;
+    opacity: 0.95;
+}
+
 .speed-control {
     background: var(--card-bg);
     border: 1px solid var(--border);
